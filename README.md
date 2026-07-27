@@ -1,0 +1,1 @@
+# kondate_app_legal
